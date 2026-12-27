@@ -1,0 +1,23 @@
+Reference accession: NM_000518.5
+Transcript length: 628 nt
+
+## HbS (c.20A>T)
+Reference window: CUGUGUUCACUAGCAACCUCAAACAGACACCAUGGUGCAUCUGACUCCUGAGGAGAAGUCUGCCGUUACUGCCCUGUGGGGCAAGGUGAACGUGGAUGAAG
+Reference structure: (((((((((((.(((.((...............)))))....((((.((....)).)))).........(((((....))))).)))))))))))...... (-26.30 kcal/mol)
+Alternate window:  CUGUGUUCACUAGCAACCUCAAACAGACACCAUGGUGCAUCUGACUCCUGUGGAGAAGUCUGCCGUUACUGCCCUGUGGGGCAAGGUGAACGUGGAUGAAG
+Alternate structure: (((((((((((.(((.((...............)))))....((((.((....)).)))).........(((((....))))).)))))))))))...... (-26.30 kcal/mol)
+Base-pair distance: 0
+
+## HbE (c.79G>A)
+Reference window: CUGCCGUUACUGCCCUGUGGGGCAAGGUGAACGUGGAUGAAGUUGGUGGUGAGGCCCUGGGCAGGCUGCUGGUGGUCUACCCUUGGACCCAGAGGUUCUUU
+Reference structure: .............(((.((((.(((((.....((((((.(..((((((((...(((...)))..))))))))).)))))))))))..)))).)))...... (-33.40 kcal/mol)
+Alternate window:  CUGCCGUUACUGCCCUGUGGGGCAAGGUGAACGUGGAUGAAGUUGGUGGUAAGGCCCUGGGCAGGCUGCUGGUGGUCUACCCUUGGACCCAGAGGUUCUUU
+Alternate structure: .............(((.((((.(((((.....((((((.(..((((((((...(((...)))..))))))))).)))))))))))..)))).)))...... (-33.20 kcal/mol)
+Base-pair distance: 0
+
+## HBB_c48G_A (c.48G>A)
+Reference window: ACCAUGGUGCAUCUGACUCCUGAGGAGAAGUCUGCCGUUACUGCCCUGUGGGGCAAGGUGAACGUGGAUGAAGUUGGUGGUGAGGCCCUGGGCAGGCUGCU
+Reference structure: .(((((...(((((..((((..(((.(.(((........))).))))..))))..)))))..)))))........((((((...(((...)))..)))))) (-30.50 kcal/mol)
+Alternate window:  ACCAUGGUGCAUCUGACUCCUGAGGAGAAGUCUGCCGUUACUGCCCUGUGAGGCAAGGUGAACGUGGAUGAAGUUGGUGGUGAGGCCCUGGGCAGGCUGCU
+Alternate structure: .(((((...(((((((((.((....)).))))((((.((((......)))))))))))))..)))))........((((((...(((...)))..)))))) (-30.30 kcal/mol)
+Base-pair distance: 25

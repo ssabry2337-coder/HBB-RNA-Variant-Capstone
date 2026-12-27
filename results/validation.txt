@@ -1,0 +1,11 @@
+Reference accession: NM_000518.5
+Transcript length: 628 nt
+CDS location: [50:494](+)
+
+Reference allele validation:
+HbS (c.20A>T): position 70, expected A, observed A - MATCH
+HbE (c.79G>A): position 129, expected G, observed G - MATCH
+HBB_c48G_A (c.48G>A): position 98, expected G, observed G - MATCH
+
+Validation summary: 3/3 reference alleles matched.
+Automated tests: 5/5 passed.

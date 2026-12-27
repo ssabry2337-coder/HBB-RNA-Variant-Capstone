@@ -1,0 +1,4 @@
+variant_id,hgvs_c,ref,alt,clinical_label,clinvar_url
+HbS,c.20A>T,A,T,Sickle cell disease-associated variant,https://www.ncbi.nlm.nih.gov/clinvar/variation/15333/
+HbE,c.79G>A,G,A,Hemoglobin E (HbE)-associated variant,https://www.ncbi.nlm.nih.gov/clinvar/variation/15161/
+HBB_c48G_A,c.48G>A,G,A,HBB nonsense variant (p.Trp16Ter),https://www.ncbi.nlm.nih.gov/clinvar/variation/38646/

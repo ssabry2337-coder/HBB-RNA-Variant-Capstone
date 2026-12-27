@@ -1,0 +1,9 @@
+name: hbb-rna
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - python=3.11
+  - biopython
+  - viennarna
+  - pytest
